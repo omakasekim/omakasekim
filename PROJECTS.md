@@ -6,13 +6,13 @@ The November 2026 release table is retained as a historical snapshot; for curren
 
 ## Projects
 
-- [zk-hyperVM](https://github.com/omakasekim/zk-hyperVM) ([workbench](https://omakasekim.github.io/workbench/)) — verifiable hardware-assisted virtualization and incremental proof systems.
-- [VMP_DEVIRT](https://github.com/omakasekim/VMP_DEVIRT) — symbolic binary analysis and de-virtualization, including `wasm-superopt` and `absint`.
-- [medcrypto](https://github.com/omakasekim/medcrypto) — lattice-based cryptography and privacy-preserving computation.
-- [sentinel-kit](https://github.com/omakasekim/sentinel-kit) — CI impact analysis, database migration checks, and privacy tooling.
-- [rusty-chain-kit](https://github.com/omakasekim/rusty-chain-kit) ([wiki](https://github.com/omakasekim/rusty-chain-kit/wiki)) — Ethereum development, smart contract analysis, and on-chain forensics.
-- [Hexane](https://github.com/omakasekim/Hexane) — a compiler and REPL for Carbon in Rust.
-- [aether](https://github.com/omakasekim/aether) and [holynix](https://github.com/omakasekim/holynix) — hypervisor and operating system experiments.
+- [zk-hyperVM](https://omakasekim.github.io/products/#zk-hypervm) ([workbench](https://omakasekim.github.io/workbench/)) — verifiable hardware-assisted virtualization and incremental proof systems.
+- [VMP_DEVIRT](https://omakasekim.github.io/products/#vmp-devirt) — symbolic binary analysis and de-virtualization, including `wasm-superopt` and `absint`.
+- [medcrypto](https://omakasekim.github.io/products/#medcrypto) — lattice-based cryptography and privacy-preserving computation.
+- [sentinel-kit](https://omakasekim.github.io/products/#sentinel-kit) — CI impact analysis, database migration checks, and privacy tooling.
+- [rusty-chain-kit](https://omakasekim.github.io/products/#rusty-chain-kit) — Ethereum development, smart contract analysis, and on-chain forensics.
+- [Hexane](https://omakasekim.github.io/products/#hexane) — a compiler and REPL for Carbon in Rust.
+- aether and [holynix](https://github.com/omakasekim/holynix) — hypervisor and operating system experiments.
 - [Elsevier-TACC](https://github.com/omakasekim/Elsevier-TACC) and [Elsevier-Educhain](https://github.com/omakasekim/Elsevier-Educhain) — implementation and evaluation code for research projects.
 - [Zeolite](https://github.com/omakasekim/Zeolite) — replicated micro-VM cluster with Raft consensus and a JIT.
 - [Silica](https://github.com/omakasekim/Silica) ([live demo](https://omakasekim.github.io/silica/)) — cellular automata and falling sand simulation.
@@ -20,7 +20,7 @@ The November 2026 release table is retained as a historical snapshot; for curren
 - [Boron](https://github.com/omakasekim/Boron) — Kotlin compile-time code generation.
 - [Rhizome](https://github.com/omakasekim/Rhizome) — BitTorrent client and Kademlia DHT in Kotlin.
 - [Ferrite](https://github.com/omakasekim/Ferrite) ([live demo](https://omakasekim.github.io/ferrite/)) — a Korean transit and route-planning app.
-- [REA](https://github.com/omakasekim/rea) ([workbench](https://omakasekim.github.io/rea/)) — reverse engineering and binary analysis tools (v7.1.0).
+- [REA](https://omakasekim.github.io/products/#rea) ([workbench](https://omakasekim.github.io/rea/)) — reverse engineering and binary analysis tools (v7.2.1).
 - [Assay](https://github.com/omakasekim/Assay) ([live demo](https://omakasekim.github.io/assay/)) — financial filing cross-checks against public sources.
 
 ## November 2026 releases
@@ -44,9 +44,9 @@ The November 2026 release table is retained as a historical snapshot; for curren
 | [Gabbro](https://github.com/omakasekim/Gabbro), [Clino](https://github.com/omakasekim/Clino), [Sard](https://github.com/omakasekim/Sard), [Scapolite](https://github.com/omakasekim/Scapolite) | 0.2.0 | Go: Raft simulator, unsafe/CGo analyzer (SARIF), JA4 fingerprinting, EVM mempool scheduler |
 | [Pyrite](https://github.com/omakasekim/Pyrite), [Boron](https://github.com/omakasekim/Boron), [Rhizome](https://github.com/omakasekim/Rhizome), [Silica](https://github.com/omakasekim/Silica), Argon | 0.3.0 | Kotlin: VM/JIT with DOT/Mermaid CFG export, KSP2 bitmask diffs & wire-safe bitpacking, BitTorrent/DHT with HTTP/UDP scrape & rate limiting, Hashlife pattern classifier, ARM7/ARM9 emulator with ELF32 loader & watchpoints |
 | [Ferrite](https://github.com/omakasekim/Ferrite) ([live](https://omakasekim.github.io/ferrite/)) | 0.4.0 | Pareto rail journeys with hour-aware transfer waits, line avoidance, via-station routing, arrive-by solver, departure presets, and offline trip optimization |
-| [zk-hyperVM](https://github.com/omakasekim/zk-hyperVM), [Zeolite](https://github.com/omakasekim/Zeolite), [medcrypto](https://github.com/omakasekim/medcrypto), [VMP_DEVIRT](https://github.com/omakasekim/VMP_DEVIRT), [ctxflow](https://github.com/omakasekim/ctxflow), [aether-license](https://github.com/omakasekim/aether-license) | 0.5.0, 0.3.0, 0.6.0, 1.3.0, 0.4.1, 0.3.0 | Rust: IVC folding checks, Raft + workload inventory/read-only Zel queries/Prometheus `/metrics`, bivariate FHE & quorum transcripts, MBA/opaque-predicate proofs, context kernel, post-quantum ML-DSA-65 (FIPS 204) licensing |
-| [Assay](https://github.com/omakasekim/Assay) ([live](https://omakasekim.github.io/assay/)), [sentinel-kit](https://github.com/omakasekim/sentinel-kit), [ceasefire](https://github.com/omakasekim/ceasefire), [fakecut](https://github.com/omakasekim/fakecut), [Educhain](https://github.com/omakasekim/Educhainkit) | 0.2.0, 1.4.0, 0.2.0, 0.2.0, 1.1.0 | Filing cross-checks with Benford screening, compliance tooling, capability sandboxing, timeline editor with FCPXML/EDL export, on-chain peer review |
-| [AirTrace](https://github.com/omakasekim/AirTrace), [NexusOS](https://github.com/omakasekim/NexusOS), [Shadeweaver](https://github.com/omakasekim/Shadeweaver), [MATH](https://github.com/omakasekim/MATH), [PHYSICS](https://github.com/omakasekim/PHYSICS) | 0.2.0 | Swift/WebGPU/Python: flight telemetry & AR visualizer, web OS runtime, WGSL shader workbench, and verified computational math & physics suites (Python 3.11–3.13 CI) |
+| [zk-hyperVM](https://omakasekim.github.io/products/#zk-hypervm), [Zeolite](https://github.com/omakasekim/Zeolite), [medcrypto](https://omakasekim.github.io/products/#medcrypto), [VMP_DEVIRT](https://omakasekim.github.io/products/#vmp-devirt), [ctxflow](https://github.com/omakasekim/ctxflow), aether-license | 0.5.0, 0.3.0, 0.6.0, 1.3.0, 0.4.1, 0.3.0 | Rust: IVC folding checks, Raft + workload inventory/read-only Zel queries/Prometheus `/metrics`, bivariate FHE & quorum transcripts, MBA/opaque-predicate proofs, context kernel, post-quantum ML-DSA-65 (FIPS 204) licensing |
+| [Assay](https://github.com/omakasekim/Assay) ([live](https://omakasekim.github.io/assay/)), [sentinel-kit](https://omakasekim.github.io/products/#sentinel-kit), [ceasefire](https://github.com/omakasekim/ceasefire), [fakecut](https://github.com/omakasekim/fakecut), Educhain | 0.2.0, 1.4.0, 0.2.0, 0.2.0, 1.1.0 | Filing cross-checks with Benford screening, compliance tooling, capability sandboxing, timeline editor with FCPXML/EDL export, on-chain peer review |
+| AirTrace, [NexusOS](https://github.com/omakasekim/NexusOS), Shadeweaver, [MATH](https://github.com/omakasekim/MATH), [PHYSICS](https://github.com/omakasekim/PHYSICS) | 0.2.0 | Swift/WebGPU/Python: flight telemetry & AR visualizer, web OS runtime, WGSL shader workbench, and verified computational math & physics suites (Python 3.11–3.13 CI) |
 
 ## Developer tools and plugins (2026-11-25)
 
